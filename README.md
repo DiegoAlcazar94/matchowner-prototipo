@@ -2,7 +2,7 @@
 
 Prototipo hecho con **Next.js 16, React 19, TypeScript y Tailwind CSS 4** para mostrar, en código que funciona, varias ideas con las que pulir [matchowner.com](https://www.matchowner.com/).
 
-📄 **[Leer el informe de propuestas](docs/PROPUESTAS.md)**: qué aporta cada una, cómo aplicarla y cómo comprobarla.
+📄 **[Leer el informe de propuestas](docs/PROPUESTAS.md)**: mejoras técnicas, diseño y experiencia de uso, y una dirección artística con referencias.
 
 ![Página de propuestas del prototipo](docs/propuestas.png)
 

@@ -2,9 +2,15 @@
 
 **Diego Alcázar** · 16 de diciembre de 2026
 
-Match Owner tiene una web rápida, cuidada y bien posicionada. Este documento reúne siete propuestas para pulir los últimos detalles. Cada una explica qué aporta, cómo aplicarla y cómo comprobar el resultado, para que podáis usarlas por separado y en el orden que prefiráis.
+Match Owner tiene una web rápida, cuidada y bien posicionada. Este documento reúne catorce propuestas y una dirección artística para que se parezca todavía más a vosotros. Podéis aplicarlas por separado y en el orden que prefiráis.
 
-Las cuatro primeras y la de seguridad están aplicadas en el [prototipo](../README.md) que acompaña a este documento.
+- [Parte 1 · Propuestas técnicas](#parte-1--propuestas-técnicas): rendimiento, accesibilidad y seguridad.
+- [Parte 2 · Diseño y experiencia de uso](#parte-2--diseño-y-experiencia-de-uso): claridad, recorrido y sistema visual.
+- [Parte 3 · Dirección artística](#parte-3--dirección-artística): concepto, competencia y referencias.
+
+Las cuatro primeras propuestas técnicas y la de seguridad están aplicadas en el [prototipo](../README.md) que acompaña a este documento. Las de diseño son, por ahora, ideas sobre el papel.
+
+# Parte 1 · Propuestas técnicas
 
 ## Punto de partida
 
@@ -159,7 +165,162 @@ La `Content-Security-Policy` conviene introducirla en dos pasos: primero como `C
 
 ---
 
-## Cómo mantener las mejoras
+# Parte 2 · Diseño y experiencia de uso
+
+Esta parte nace de recorrer la web como lo haría alguien que busca piso, en un móvil de 390 px y en un portátil de 1440 px. Son hipótesis de diseño: al final propongo cómo comprobarlas con usuarios reales.
+
+## Lo que ya funciona muy bien
+
+- **Se entiende enseguida.** «El match directo entre personas e inmuebles» resume el producto en una frase.
+- **El producto se prueba, no solo se cuenta.** El móvil de la cabecera se puede usar: enseña la mecánica en dos segundos.
+- **La marca tiene recursos propios.** La cerradura del isotipo, las manos ilustradas y la palabra MOW no se parecen a nada del sector. La mano que recorre la línea del tiempo es un gran detalle.
+- **Los colores tienen función.** Azul para la confianza, naranja para la acción y celeste para acompañar.
+- **La página para inmobiliarias es muy clara.** «Menos puerta fría. Más puertas abiertas.» habla el idioma de su público, y el recorrido es corto.
+- **La ficha de Marqués de Sotelo enseña de verdad una casa:** vídeo, plano, metros por estancia y fotos por habitación.
+
+## Resumen
+
+| | Propuesta | Qué aporta | Esfuerzo |
+|---|---|---|---|
+| 8 | Llevar cada botón de descarga a su tienda | Menos pasos hasta la app | Bajo |
+| 9 | Convertir el MOW en el protagonista | Una idea propia y fácil de recordar | Medio |
+| 10 | Preguntar pronto «¿qué buscas?» | Cada persona ve antes lo suyo | Medio |
+| 11 | Contar la historia en menos pasos | Más gente llega al final | Medio |
+| 12 | Enseñar las pruebas de la confianza | Afirmaciones más creíbles | Bajo |
+| 13 | Dar más presencia a casas y personas | Calidez y cercanía | Medio |
+| 14 | Unificar el sistema visual | La misma marca en todas las páginas | Medio |
+
+## 8. Llevar cada botón de descarga a su tienda
+
+**Ahora.** «Descarga la app», en el menú y en la barra fija del móvil, baja hasta el final de la página, donde hay que elegir tienda y pulsar otra vez.
+
+**Propuesta.** En el móvil, abrir directamente App Store o Google Play según el dispositivo. En el ordenador, mostrar un código QR, como ya hacéis en la ficha de la vivienda.
+
+**Cómo comprobarlo.** Comparar cuántas visitas llegan a la tienda antes y después.
+
+## 9. Convertir el MOW en el protagonista
+
+**Ahora.** El MOW es vuestra idea más original. En la portada aparece en la demo y en el cierre, pero su significado solo se explica en la página de inmobiliarias: una conexión basada en el interés mutuo.
+
+**Propuesta.**
+
+- Explicarlo en una frase al principio: «Cuando el interés es mutuo, hay MOW».
+- Convertirlo en la recompensa de la demo: al encajar, las manos se juntan y aparece la palabra MOW. Hoy todos los «me encaja» muestran el mismo mensaje.
+- Enseñar los dos lados: primero elige quien busca y después responde quien ofrece.
+
+**Cómo comprobarlo.** Preguntar a cinco personas, tras un minuto en la web, qué es un MOW.
+
+## 10. Preguntar pronto «¿qué buscas?»
+
+**Ahora.** La web habla a tres públicos. El selector entre interesados y propietarios llega en la sexta pantalla del portátil y en la novena del móvil.
+
+**Propuesta.** Ofrecer tres caminos bajo el titular: **busco casa**, **ofrezco mi casa** y **soy inmobiliaria**. Los dos primeros adaptan los pasos y la demo; el tercero lleva a su página.
+
+Añadiría también la pregunta «¿Cuánto cuesta?» a las frecuentes. El «0 % comisión» aparece en la cabecera y la comisión de cierre se aclara en una respuesta, pero no se dice si la app es gratuita.
+
+## 11. Contar la historia en menos pasos
+
+**Ahora.** La portada tiene 13 secciones: unas 15 pantallas en portátil y 21 en móvil. La verificación, vuestro gran argumento, se explica en varias de ellas.
+
+**Propuesta.** Agrupar los mensajes para que cada sección tenga una sola idea:
+
+| Orden | Sección | Idea |
+|---|---|---|
+| 1 | Cabecera con demo y tres caminos | Qué es y para quién |
+| 2 | Medios | Otros ya hablan de ello |
+| 3 | El problema | Por qué hace falta |
+| 4 | Así ocurre un MOW | Cómo funciona, según el camino elegido |
+| 5 | Verificación | Por qué puedes confiar |
+| 6 | Viviendas reales | Qué vas a encontrar |
+| 7 | Inmobiliarias | Resumen y enlace a su página |
+| 8 | Preguntas y descarga | Resolver dudas y actuar |
+
+La comparativa puede integrarse en la verificación. La línea del tiempo encajaría en una página sobre la empresa, que interesa más a prensa e inversores.
+
+## 12. Enseñar las pruebas de la confianza
+
+- **Citar las fuentes** de las cifras del 40 %, el 70 % y los 300 €. Un dato con origen pesa más.
+- **Mostrar la verificación en acción:** una ficha que va recibiendo los sellos de identidad, titularidad y calidad, en vez de describirla con texto.
+- **Usar lo que ya tenéis:** una frase de cada medio junto a su logotipo y, cuando las haya, opiniones reales de usuarios.
+
+## 13. Dar más presencia a casas y personas
+
+**Ahora.** La portada apenas tiene fotografía: las viviendas de la demo. El resto son tarjetas, iconos y degradados.
+
+**Propuesta.** Traer a la portada viviendas reales, con la calidad de la ficha de Marqués de Sotelo, y fotografía propia de Valencia: luz, balcones, barrios y personas. Es también una ventaja local que una plataforma nacional no puede copiar.
+
+## 14. Unificar el sistema visual
+
+- **Un mismo estilo en todas las páginas.** La portada usa títulos en mayúsculas y texto blanco en los botones; las páginas de pisos, otro azul, títulos en minúscula y texto oscuro en los botones.
+- **Más variedad de composición.** Las tarjetas translúcidas se repiten en varias secciones. Reservarlas para la app las haría más especiales.
+- **Texto pequeño más legible.** Hay etiquetas de 11 y 12 px, y enlaces blancos del pie sobre la franja naranja, con un contraste de 3,6:1. Un fondo azul continuo lo resuelve.
+- **Enlaces más fáciles de tocar.** En el pie miden unos 14 px de alto; la referencia de accesibilidad son 24 px.
+- **Una guía breve** con colores, botones, títulos y espacios ayudaría a que la web, la app y el panel crezcan juntos.
+
+---
+
+# Parte 3 · Dirección artística
+
+## La oportunidad
+
+He comparado la primera pantalla de dos plataformas cercanas:
+
+| | Qué enseña primero | Qué transmite |
+|---|---|---|
+| [Housfy](https://housfy.com/) | Balcones con vecinos, accesos por servicio y reseñas | Cercanía y solvencia |
+| [Badi](https://badi.com/es) | Personas en una cocina y un buscador | Vida cotidiana |
+| **Match Owner** | Un móvil que se puede usar | Tecnología y juego |
+
+Match Owner es la única de las tres que empieza con una interacción. Ahí está su diferencia: las otras muestran casas o servicios, y vosotros podéis mostrar **el momento en que dos personas encajan**.
+
+## El concepto: una cerradura que se abre
+
+El isotipo ya es una cerradura. La propuesta es que la web entera cuente cómo se abre:
+
+1. **Mirar.** La cerradura es una ventana: dentro se ve una casa de Valencia.
+2. **Acercarse.** Al avanzar, la cerradura crece y la casa ocupa la pantalla. Las manos guían el camino.
+3. **Encajar.** Las dos manos se encuentran y aparece el MOW.
+4. **Entrar.** La página se abre a viviendas y personas reales, y a la descarga.
+
+| Recurso | Cómo usarlo |
+|---|---|
+| **Color** | Azul y celeste como base, con un blanco más cálido. Naranja solo para la acción y para el MOW, así cada aparición significa algo |
+| **Tipografía** | Mantener la actual, que tiene carácter. Mayúsculas solo en la cabecera y en el cierre. La palabra MOW, dibujada a mano, para los momentos de emoción |
+| **Imagen** | Luz natural y espacios vividos, mejor que interiores de catálogo |
+| **Movimiento** | Un momento memorable, la cerradura, y el resto discreto |
+| **Voz** | Cercana para conectar, sobria al hablar de identidad, dinero y datos |
+
+El equilibrio importa: una casa es una de las decisiones más serias de la vida. El juego debe estar en la conexión, nunca en la verificación.
+
+## Referencias en Awwwards
+
+| Web | Reconocimiento | Qué se puede aprender |
+|---|---|---|
+| [Monument](https://www.awwwards.com/sites/monument) | Site of the Day, 10-12-2026 | Una forma propia que funciona como ventana a la imagen. Es la idea de la cerradura |
+| [Casa Momo](https://www.awwwards.com/sites/casa-momo) | Site of the Day, 2-12-2026 | Fotografía cálida y muy poco texto para que apetezca entrar |
+| [Fine Acts](https://www.awwwards.com/sites/fine-acts) | Site of the Day, 13-12-2026 | Tono juguetón para hablar de temas serios |
+| [Springs](https://www.awwwards.com/sites/springs) | Site of the Day, 8-3-2026 | Transiciones con un único motivo visual, el agua |
+| [Cal.com](https://www.awwwards.com/sites/cal-com-2) | Nominada, 11-12-2026 | Piezas del producto dentro del propio titular |
+
+Awwwards [valora](https://www.awwwards.com/about-evaluation) diseño (40 %), usabilidad (30 %), creatividad (20 %) y contenido (10 %). Match Owner parte con ventaja en usabilidad técnica y tiene un concepto propio por explotar, que es donde más recorrido veo.
+
+No trasladaría las pantallas de carga ni el 3D pesado habituales en webs premiadas. Aquí la gente viene a buscar casa, muchas veces desde el móvil: la cerradura se puede hacer con CSS y SVG, sin perder el 97 de rendimiento, y con una versión quieta para quien prefiere menos movimiento.
+
+## Cómo comprobar estas ideas
+
+Con cinco personas que busquen o tengan vivienda, y tres tareas:
+
+1. Explica con tus palabras qué es Match Owner y qué es un MOW.
+2. Quieres alquilar tu piso: averigua qué tendrías que hacer y cuánto te costaría.
+3. Descarga la app.
+
+Anotaría dónde dudan, cuánto tardan y qué palabras usan. Con eso decidiría qué propuestas merecen desarrollarse y cuáles descartar.
+
+---
+
+# Anexo
+
+## Cómo mantener las mejoras técnicas
 
 El prototipo incluye [pruebas automáticas](../e2e/regresiones.spec.ts) que se ejecutan en cada cambio: ocho anchos de pantalla, titular sin JavaScript, movimiento reducido, campos provisionales, accesibilidad y cabeceras. Se pueden adaptar a vuestro proyecto.
 
