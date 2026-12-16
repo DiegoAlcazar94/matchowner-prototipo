@@ -1,5 +1,6 @@
 import { DashboardShowcase } from "@/components/dashboard-showcase";
 import { Hero } from "@/components/hero";
+import { Keyhole } from "@/components/keyhole";
 import {
   Comparison,
   Faq,
@@ -13,6 +14,7 @@ export default function HomePage() {
     <>
       <Hero />
       <Problems />
+      <Keyhole />
       <Solution />
       <DashboardShowcase />
       <Comparison />
