@@ -22,7 +22,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 bg-navy text-white">
       <div className="shell flex min-h-16 items-center justify-between gap-6">
-        <Link href="/" aria-label="Match Owner, prototipo: inicio" className="py-3">
+        <Link href="/" prefetch={false} className="py-3">
           <Wordmark />
         </Link>
 
@@ -30,7 +30,7 @@ export function SiteHeader() {
           <ul className="flex items-center gap-7 font-semibold">
             {links.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="py-3 hover:text-ice">
+                <Link href={link.href} prefetch={false} className="py-3 hover:text-ice">
                   {link.label}
                 </Link>
               </li>
@@ -52,6 +52,7 @@ export function SiteHeader() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
+                    prefetch={false}
                     className="flex min-h-11 items-center rounded-xl px-4 font-semibold hover:bg-mist"
                   >
                     {link.label}
