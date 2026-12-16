@@ -77,3 +77,32 @@
   font-weight: 700;
   transition: background-color 150ms;
 }
+
+/* ---------- Hero: el texto nunca se oculta, solo se anima lo decorativo ---------- */
+.hero-underline {
+  background: linear-gradient(var(--color-orange), var(--color-orange)) 0 100% /
+    100% 0.07em no-repeat;
+  box-decoration-break: clone;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-underline {
+    animation: underline-in 600ms ease-out;
+  }
+
+  .hero-phone {
+    animation: phone-in 600ms ease-out;
+  }
+}
+
+@keyframes underline-in {
+  from {
+    background-size: 0 0.07em;
+  }
+}
+
+@keyframes phone-in {
+  from {
+    transform: translateY(24px);
+  }
+}
