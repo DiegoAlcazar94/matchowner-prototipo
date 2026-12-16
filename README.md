@@ -10,7 +10,7 @@ No pertenece a Match Owner SL. No usa su logotipo, su tipografía ni sus imágen
 
 | Fallo en la original | Causa | Solución | Código |
 |---|---|---|---|
-| Scroll horizontal de 17 a 69 px en los anchos medidos entre 768 y 1366 px | El dashboard gira en 3D sobre su borde superior y la perspectiva agranda el inferior | Girar sobre el borde inferior | [`globals.css`](src/app/globals.css) |
+| Scroll horizontal de 17 a 90 px en los anchos medidos entre 768 y 1366 px | El dashboard gira en 3D sobre su borde superior y la perspectiva agranda el inferior | Girar sobre el borde inferior | [`globals.css`](src/app/globals.css) |
 | El titular aparece 1,4 s después del primer pintado en móvil | El `h1` llega con `opacity: 0` y espera a React | Texto visible en el HTML; solo se anima lo decorativo, con CSS | [`hero.tsx`](src/components/hero.tsx) |
 | Campos sin rellenar y notas internas en dos páginas legales | Se publicó un borrador | Datos en un único fichero y build que falla si queda alguno | [`legal.ts`](src/content/legal.ts), [`placeholders.mjs`](scripts/placeholders.mjs) |
 | Botones con contraste 3,6:1 | Blanco sobre el naranja de marca | El naranja oscuro de su propia paleta, 5:1 | [`globals.css`](src/app/globals.css) |
