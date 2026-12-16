@@ -2,7 +2,7 @@
 
 **Diego Alcázar** · 16 de diciembre de 2026
 
-Match Owner tiene una web rápida, cuidada y bien posicionada. Este documento reúne catorce propuestas y una dirección artística para que se parezca todavía más a vosotros. Podéis aplicarlas por separado y en el orden que prefiráis.
+Match Owner tiene una web rápida, cuidada y bien posicionada. Este documento reúne dieciocho propuestas y una dirección artística para que se parezca todavía más a vosotros. Podéis aplicarlas por separado y en el orden que prefiráis.
 
 - [Parte 1 · Propuestas técnicas](#parte-1--propuestas-técnicas): rendimiento, accesibilidad y seguridad.
 - [Parte 2 · Diseño y experiencia de uso](#parte-2--diseño-y-experiencia-de-uso): claridad, recorrido y sistema visual.
@@ -189,6 +189,10 @@ Esta parte nace de recorrer la web como lo haría alguien que busca piso, en un 
 | 12 | Enseñar las pruebas de la confianza | Afirmaciones más creíbles | Bajo |
 | 13 | Dar más presencia a casas y personas | Calidez y cercanía | Medio |
 | 14 | Unificar el sistema visual | La misma marca en todas las páginas | Medio |
+| 15 | Dar un papel a «Existe una forma más segura» | Una transición con sentido | Bajo o alto, según el camino |
+| 16 | Hacer que la mano camine de verdad | Un detalle de marca mejor acabado | Medio |
+| 17 | Facilitar el contacto por correo | Nadie se queda sin poder escribiros | Bajo |
+| 18 | Contar mejor el juego y los premios | Más participación y menos dudas | Medio |
 
 ## 8. Llevar cada botón de descarga a su tienda
 
@@ -256,6 +260,72 @@ La comparativa puede integrarse en la verificación. La línea del tiempo encaja
 - **Texto pequeño más legible.** Hay etiquetas de 11 y 12 px, y enlaces blancos del pie sobre la franja naranja, con un contraste de 3,6:1. Un fondo azul continuo lo resuelve.
 - **Enlaces más fáciles de tocar.** En el pie miden unos 14 px de alto; la referencia de accesibilidad son 24 px.
 - **Una guía breve** con colores, botones, títulos y espacios ayudaría a que la web, la app y el panel crezcan juntos.
+
+## 15. Dar un papel a «Existe una forma más segura»
+
+**Ahora.** Es una pausa entre el problema y la solución: una frase, la cerradura que se convierte en logotipo y una línea blanca fina arriba y otra abajo. La de abajo termina justo en el borde de la sección, sin llegar a unirse con nada, y parece un resto del diseño. La sección ocupa más de tres cuartos de la pantalla de un portátil sin añadir información nueva.
+
+**Propuesta.** Hay dos caminos:
+
+- **El sencillo:** quitar las líneas y unir la frase con la sección siguiente, «La solución».
+- **El ambicioso:** convertirla en el gran momento de la página. La cerradura crece al bajar, se abre y deja ver una casa. La línea deja de ser un adorno y pasa a ser la luz que sale por la cerradura y guía hasta la solución. Es el concepto de la [Parte 3](#el-concepto-una-cerradura-que-se-abre).
+
+**Cómo comprobarlo.** Ver si más visitas continúan hasta «La solución».
+
+## 16. Hacer que la mano camine de verdad
+
+**Ahora.** La mano que recorre la línea del tiempo es una idea estupenda. Está hecha con cuatro dibujos que se sustituyen de golpe cada 13 px de scroll, más o menos, así que se percibe más como un deslizamiento que como un paseo. Además, baja con el pulgar hacia atrás y el brazo termina en un corte recto dentro de la burbuja.
+
+**Propuesta.**
+
+- **Orientación:** darle la vuelta para que avance hacia donde mira, con los dedos apoyados en la línea como si fuera el suelo.
+- **Fluidez:** animar los dedos por separado en un único SVG, o pasar de cuatro a ocho dibujos. Cada paso debería coincidir con la distancia recorrida, para que los dedos no patinen, y sumar un leve balanceo.
+- **Brazo:** suavizar el final con un guante o un puño de manga, o ampliar la mano para que sea el borde de la burbuja el que la recorte. La segunda opción es la más rápida; el guante aporta más personaje.
+- **Movimiento reducido:** mostrar la mano quieta en la etapa actual.
+
+**Cómo comprobarlo.** Grabar la pantalla y verla a cámara lenta: el dedo que apoya no debe moverse respecto a la línea.
+
+## 17. Facilitar el contacto por correo
+
+**Ahora.** El enlace `info@matchowner.com` está bien configurado y abre el programa de correo con el destinatario puesto. Pero si el equipo no tiene ninguno asociado, algo habitual en quien usa Gmail u Outlook desde el navegador, al pulsarlo puede no ocurrir nada y parece roto.
+
+**Propuesta.** Mantener el enlace y ofrecer siempre una alternativa:
+
+- Un botón **Copiar correo** al lado, con un aviso de «Correo copiado».
+- Un asunto ya escrito, para saber de dónde viene cada mensaje.
+- Más adelante, un formulario breve con nombre, correo y mensaje.
+
+```html
+<a href="mailto:info@matchowner.com?subject=Consulta%20desde%20la%20web">info@matchowner.com</a>
+<button type="button">Copiar correo</button>
+```
+
+**Cómo comprobarlo.** Probarlo en un equipo sin programa de correo: tiene que haber una forma clara de escribiros.
+
+## 18. Contar mejor el juego y los premios
+
+**Lo que ya funciona.** Los premios son muy buenos y encajan con la marca: un mes de alquiler, un pack de unos 500 € para estrenar casa y un año de Match Owner Pro. Y 1.054 participantes es una cifra que anima.
+
+**Ahora.** Al llegar desde «Gana premios» quedan dudas importantes:
+
+- **Qué es el juego.** Se pide «bate tu récord en el juego», pero no se explica en qué consiste, dónde se juega ni si hace falta la app.
+- **Cómo se gana.** La palabra «premios» hace pensar en un sorteo, aunque es una clasificación por puntos. No se indica cuántos puntos da cada acción.
+- **Cuándo termina.** La fecha, el 11 de febrero, solo aparece en el formulario de alta.
+- **«Solo 3 premios»** pone el foco en lo difícil que es ganar, junto a más de mil participantes.
+
+**Propuesta.**
+
+1. **Enseñar el juego** con una captura, un vídeo de cinco segundos o, mejor, una partida de prueba sin registro.
+2. **Explicarlo en tres pasos:** *Invita · Juega · Sube en el ranking*, con los puntos de cada acción.
+3. **Cambiar el mensaje de la etiqueta.** En lugar de «Solo 3 premios», algo como «¡Que no se te escapen! Termina el 11 de febrero», con los días que quedan. La urgencia funciona porque la fecha es real; conviene no usar cuentas atrás que se reinicien.
+4. **Usar el mismo móvil que en la portada.** La tarjeta recuerda a una pantalla, pero sin llegar a parecerlo. Con el marco del móvil y los premios deslizándose como viviendas, la página enseñaría de paso cómo funciona la app.
+5. **Dar vida a cada premio** con una ilustración propia: unas llaves, una caja de mudanza, la cerradura.
+6. **Motivar a quien no va primero** con metas intermedias, como insignias o ventajas en la app al llegar a cierta puntuación.
+7. **Enlazar las bases del concurso y la privacidad** junto al formulario, que pide nombre, correo y teléfono opcional.
+
+**Cómo comprobarlo.** Preguntar a cinco personas, tras ver la página, a qué se juega, cómo se gana y cuándo acaba. Después, comparar cuántas visitas pulsan «Quiero participar».
+
+*Revisado solo con la información pública, sin crear una cuenta. Es posible que parte de esto se explique después del registro.*
 
 ---
 
