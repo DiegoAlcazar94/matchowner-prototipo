@@ -106,3 +106,45 @@
     transform: translateY(24px);
   }
 }
+
+/* ---------- Dashboard inclinado sin scroll horizontal ----------
+ * Con `transform-origin: center top`, rotateX() acerca el borde inferior al
+ * espectador y la perspectiva lo hace más ancho que su contenedor: la página
+ * gana scroll horizontal. Con el eje en el borde inferior, ese borde se queda
+ * en z = 0 (su ancho real) y el resto se aleja, así que nunca puede desbordar.
+ * No hace falta `overflow: hidden`, que solo taparía el síntoma.
+ */
+.tilt-scene {
+  perspective: 1000px;
+}
+
+.tilt-card {
+  transform: rotateX(20deg);
+  transform-origin: center bottom;
+}
+
+/* La tarjeta se endereza al hacer scroll, sin JavaScript. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .tilt-card {
+      animation: straighten linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 50%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt-card {
+    transform: none;
+  }
+}
+
+@keyframes straighten {
+  from {
+    transform: rotateX(20deg);
+  }
+  to {
+    transform: rotateX(0);
+  }
+}
