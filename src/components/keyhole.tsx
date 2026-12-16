@@ -64,7 +64,7 @@ function Room() {
       <path d="M530 130h540v250H530z" fill="#ffc998" />
       <circle cx="800" cy="440" r="105" fill="#fff0cf" />
       <path clipPath="url(#balcony)" d="M530 640h90v-60h80v40h70v-70h60l20-30 20 30h40v60h60v-40h100v70h100v130H530z" fill="#8a4a6b" />
-      <path d="M930 600V380l12-14h66l12 14v220z" fill="#6b3a5e" />
+      <path d="M930 640V380l12-14h66l12 14v260z" fill="#6b3a5e" />
       <path d="M952 366v-34h46v34zM962 332l13-32 13 32z" fill="#6b3a5e" />
       <path d="M962 400h26v50h-26z" fill="#ffb27a" />
       {/* Barandilla */}
