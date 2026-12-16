@@ -1,7 +1,8 @@
 const patterns = [
   /\[[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ /]{2,}\]/g, // [EMAIL PRIVACIDAD], [SI EXISTE / NO APLICA]
   /campos? pendientes?/gi,
-  /antes de (?:su )?(?:la )?publica(?:r|ción)(?: esta información)?/gi,
+  // Concreto a propósito: "lo verificamos antes de publicar" es texto legítimo.
+  /antes de (?:la publicación|publicación|publicar esta información)/gi,
   /lorem ipsum/gi,
   /\b(?:TODO|FIXME)\b/g,
 ];
