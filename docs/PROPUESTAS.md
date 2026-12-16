@@ -8,7 +8,7 @@ Match Owner tiene una web rápida, cuidada y bien posicionada. Este documento re
 - [Parte 2 · Diseño y experiencia de uso](#parte-2--diseño-y-experiencia-de-uso): claridad, recorrido y sistema visual.
 - [Parte 3 · Dirección artística](#parte-3--dirección-artística): concepto, competencia y referencias.
 
-Las cuatro primeras propuestas técnicas y la de seguridad están aplicadas en el [prototipo](../README.md) que acompaña a este documento. Las de diseño son, por ahora, ideas sobre el papel.
+Las cuatro primeras propuestas técnicas y la de seguridad están aplicadas en el [prototipo](../README.md) que acompaña a este documento. De las de diseño, ya se pueden probar dos: el MOW en la demo (9) y la cerradura que se abre (15). El resto son, por ahora, ideas sobre el papel.
 
 # Parte 1 · Propuestas técnicas
 
@@ -214,6 +214,8 @@ Esta parte nace de recorrer la web como lo haría alguien que busca piso, en un 
 
 **Cómo comprobarlo.** Preguntar a cinco personas, tras un minuto en la web, qué es un MOW.
 
+**En el prototipo:** [`phone-demo.tsx`](../src/components/phone-demo.tsx). Al pulsar «Me encaja» responde la otra parte, y solo hay MOW si el interés es mutuo: una de las tres viviendas dice que no.
+
 ## 10. Preguntar pronto «¿qué buscas?»
 
 **Ahora.** La web habla a tres públicos. El selector entre interesados y propietarios llega en la sexta pantalla del portátil y en la novena del móvil.
@@ -271,6 +273,10 @@ La comparativa puede integrarse en la verificación. La línea del tiempo encaja
 - **El ambicioso:** convertirla en el gran momento de la página. La cerradura crece al bajar, se abre y deja ver una casa. La línea deja de ser un adorno y pasa a ser la luz que sale por la cerradura y guía hasta la solución. Es el concepto de la [Parte 3](#el-concepto-una-cerradura-que-se-abre).
 
 **Cómo comprobarlo.** Ver si más visitas continúan hasta «La solución».
+
+**En el prototipo:** el camino ambicioso, en [`keyhole.tsx`](../src/components/keyhole.tsx). Está hecho con CSS y SVG, sin JavaScript. Suma unos 3 KB, mantiene el 100 de rendimiento en local y se ve quieto si se pide menos movimiento o el navegador no admite animaciones ligadas al scroll.
+
+![La cerradura del prototipo a medio abrir, con un balcón de Valencia al fondo](cerradura.png)
 
 ## 16. Hacer que la mano camine de verdad
 
