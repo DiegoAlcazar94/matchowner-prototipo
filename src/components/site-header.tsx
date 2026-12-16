@@ -4,7 +4,7 @@ const links = [
   { href: "/#solucion", label: "La solución" },
   { href: "/#dashboard", label: "Dashboard" },
   { href: "/#faq", label: "FAQ" },
-  { href: "/auditoria/", label: "Qué se ha corregido" },
+  { href: "/propuestas/", label: "Propuestas de mejora" },
 ];
 
 export function Wordmark() {

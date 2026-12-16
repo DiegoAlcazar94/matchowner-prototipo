@@ -1,22 +1,24 @@
-# Match Owner · prototipo no oficial
+# Propuestas de mejora para Match Owner
 
-Ejercicio de frontend con **Next.js 16, React 19, TypeScript y Tailwind CSS 4**. Parte de la portada de [matchowner.com](https://www.matchowner.com/) y corrige fallos concretos que he medido en ella.
+Prototipo hecho con **Next.js 16, React 19, TypeScript y Tailwind CSS 4** para mostrar, en código que funciona, varias ideas con las que pulir [matchowner.com](https://www.matchowner.com/).
 
-No pertenece a Match Owner SL. No usa su logotipo, su tipografía ni sus imágenes, no recoge datos y no se indexa en buscadores.
+📄 **[Leer el informe de propuestas](docs/PROPUESTAS.md)**: qué aporta cada una, cómo aplicarla y cómo comprobarla.
 
-![Página del prototipo con las mediciones de antes y después](docs/auditoria.png)
+![Página de propuestas del prototipo](docs/propuestas.png)
 
-## Qué corrige
+> Proyecto personal y no oficial. No pertenece a Match Owner SL, no usa su logotipo, su tipografía ni sus imágenes, no recoge datos y no se indexa en buscadores.
 
-| Fallo en la original | Causa | Solución | Código |
-|---|---|---|---|
-| Scroll horizontal de 17 a 90 px en los anchos medidos entre 768 y 1366 px | El dashboard gira en 3D sobre su borde superior y la perspectiva agranda el inferior | Girar sobre el borde inferior | [`globals.css`](src/app/globals.css) |
-| El titular aparece 1,4 s después del primer pintado en móvil | El `h1` llega con `opacity: 0` y espera a React | Texto visible en el HTML; solo se anima lo decorativo, con CSS | [`hero.tsx`](src/components/hero.tsx) |
-| Campos sin rellenar y notas internas en dos páginas legales | Se publicó un borrador | Datos en un único fichero y build que falla si queda alguno | [`legal.ts`](src/content/legal.ts), [`placeholders.mjs`](scripts/placeholders.mjs) |
-| Botones con contraste 3,6:1 | Blanco sobre el naranja de marca | El naranja oscuro de su propia paleta, 5:1 | [`globals.css`](src/app/globals.css) |
-| Faltan cabeceras de seguridad | No están configuradas en el hosting | CSP, anti-iframe, `nosniff` y otras | [`firebase.json`](firebase.json) |
+## Qué incluye
 
-Las mediciones, el método y sus límites están en [docs/AUDITORIA.md](docs/AUDITORIA.md). La página `/auditoria/` incluye una demo que reproduce el fallo del giro 3D y mide el desborde en directo.
+| Propuesta | Resultado | Código |
+|---|---|---|
+| Titular visible desde el primer pintado | Sin la espera de 1,4 s en móvil | [`hero.tsx`](src/components/hero.tsx) |
+| Nuevo eje de giro del dashboard 3D | Mismo efecto, sin desplazamiento lateral | [`globals.css`](src/app/globals.css) |
+| Datos legales en un único fichero | La build avisa si falta alguno | [`legal.ts`](src/content/legal.ts) |
+| Botones con más contraste | De 3,6:1 a 5:1 con su propia paleta | [`globals.css`](src/app/globals.css) |
+| Cabeceras de seguridad | Protección extra en el hosting | [`firebase.json`](firebase.json) |
+
+La página `/propuestas/` tiene una demo interactiva que compara los dos ejes de giro.
 
 ## Cómo ejecutarlo
 
@@ -27,7 +29,7 @@ npm install
 npm run dev        # desarrollo, en http://localhost:3000
 ```
 
-Para probar la versión de producción con las cabeceras de seguridad:
+Versión de producción, con las cabeceras de seguridad:
 
 ```bash
 npm run build
@@ -37,4 +39,8 @@ npm test           # necesita Google Chrome
 
 ## Tests
 
-Cada fallo tiene su prueba en [`e2e/regresiones.spec.ts`](e2e/regresiones.spec.ts): desborde en ocho anchos, titular sin JavaScript, movimiento reducido, notas internas, accesibilidad con axe y cabeceras. GitHub Actions las ejecuta en cada push.
+Cada propuesta tiene su prueba en [`e2e/regresiones.spec.ts`](e2e/regresiones.spec.ts): ocho anchos de pantalla, titular sin JavaScript, movimiento reducido, campos provisionales, accesibilidad con axe y cabeceras. GitHub Actions las ejecuta en cada push.
+
+## Autoría
+
+Diego Alcázar, estudiante de Desarrollo de Aplicaciones Web. Desarrollado con ayuda de Claude Code.

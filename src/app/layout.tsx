@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: "%s · Prototipo no oficial",
   },
   description:
-    "Ejercicio de frontend: rediseño técnico no oficial de la web de Match Owner que corrige fallos medidos en la original.",
+    "Prototipo no oficial con propuestas de mejora para la web de Match Owner.",
   // Es un ejercicio: no debe competir en buscadores con la web real.
   robots: { index: false, follow: false },
 };

@@ -3,15 +3,15 @@
 import { useEffect, useRef, useState } from "react";
 
 const variants = {
-  original: { label: "Original", origin: "center top", scale: "scale(0.94) " },
-  fixed: { label: "Corregido", origin: "center bottom", scale: "" },
+  current: { label: "Actual", origin: "center top", scale: "scale(0.94) " },
+  proposal: { label: "Propuesta", origin: "center bottom", scale: "" },
 };
 
 type Variant = keyof typeof variants;
 
-/** Reproduce el fallo del dashboard dentro de un recuadro y mide cuánto desborda. */
+/** Compara los dos ejes de giro dentro de un recuadro y mide cuánto sobresale la tarjeta. */
 export function TiltDemo() {
-  const [variant, setVariant] = useState<Variant>("original");
+  const [variant, setVariant] = useState<Variant>("current");
   const [overflow, setOverflow] = useState<number | null>(null);
   const viewport = useRef<HTMLDivElement>(null);
 
@@ -50,7 +50,7 @@ export function TiltDemo() {
         ))}
       </fieldset>
       <p aria-live="polite" className="mt-4 text-lg">
-        Desborde horizontal:{" "}
+        Sobresale por la derecha:{" "}
         <strong data-testid="tilt-demo-overflow">
           {overflow === null ? "midiendo…" : `${overflow} px`}
         </strong>
@@ -63,7 +63,7 @@ export function TiltDemo() {
         tabIndex={0}
         className="@container mt-5 overflow-x-auto rounded-2xl border-2 border-ink/25 bg-white"
       >
-        <div className="px-[2.4cqw] py-6" style={{ perspective: "98cqw" }}>
+        <div className="px-[2.4cqw] py-6" style={{ perspective: "117cqw" }}>
           <div
             data-testid="tilt-demo-card"
             className="grid aspect-4/3 place-items-center rounded-2xl bg-navy text-center text-xl font-bold text-ice"

@@ -2,7 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { findPlaceholders } from "../scripts/placeholders.mjs";
 
-const pages = ["/", "/auditoria/", "/privacidad/", "/terminos/", "/eliminar-cuenta/"];
+const pages = ["/", "/propuestas/", "/privacidad/", "/terminos/", "/eliminar-cuenta/"];
 const widths = [320, 375, 768, 1024, 1280, 1366, 1440, 1920];
 
 for (const width of widths) {
@@ -26,11 +26,11 @@ for (const width of widths) {
   });
 }
 
-test("la demo reproduce el fallo original y su corrección", async ({ page }) => {
-  await page.goto("/auditoria/");
+test("la demo compara los dos ejes de giro", async ({ page }) => {
+  await page.goto("/propuestas/");
   const overflow = page.getByTestId("tilt-demo-overflow");
   await expect(overflow).toHaveText(/^[1-9]\d* px$/);
-  await page.getByLabel("Corregido").check();
+  await page.getByLabel("Propuesta").check();
   await expect(overflow).toHaveText("0 px");
 });
 
@@ -68,8 +68,8 @@ test("navegar por el menú no produce errores", async ({ page }) => {
     if (message.type() === "error") errors.push(message.text());
   });
   await page.goto("/");
-  await page.getByRole("link", { name: "Qué se ha corregido" }).click();
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Qué se ha corregido y cómo");
+  await page.getByRole("link", { name: "Propuestas de mejora" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Propuestas de mejora");
   await page.getByRole("link", { name: "Política de privacidad" }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Política de privacidad");
   expect(errors).toEqual([]);

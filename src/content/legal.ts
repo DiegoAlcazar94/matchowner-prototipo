@@ -10,7 +10,7 @@ export const company = {
   /**
    * Correo del Delegado de Protección de Datos. Si hace falta nombrarlo lo
    * decide la empresa con su asesoría: mientras no haya dato, no se pinta la
-   * fila, en vez de publicar una nota interna.
+   * fila.
    */
   dpoEmail: undefined as string | undefined,
 };

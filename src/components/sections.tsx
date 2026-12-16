@@ -61,7 +61,7 @@ const rows = [
   ["Ayuda profesional", "La elige el propietario", "No existe", "No existe"],
 ];
 
-/** Una sola tabla para todos los anchos; la original duplica el contenido en móvil. */
+/** Una sola tabla para todos los anchos. */
 export function Comparison() {
   return (
     <section aria-labelledby="compare-title" className="bg-mist py-20 md:py-28">
@@ -90,7 +90,7 @@ export function Comparison() {
           </tbody>
         </table>
         <p className="mt-4 text-sm text-muted">
-          Comparativa tomada de la web original; no se ha contrastado.
+          Datos de la comparativa publicada en matchowner.com.
         </p>
       </div>
     </section>
