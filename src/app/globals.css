@@ -148,3 +148,46 @@
     transform: rotateX(0);
   }
 }
+
+/* ---------- Comparativa: tabla en escritorio, fichas en móvil ---------- */
+.compare :is(th, td) {
+  padding: 1rem;
+  border-bottom: 1px solid rgb(35 35 61 / 0.15);
+  vertical-align: top;
+}
+
+@media (max-width: 47.99rem) {
+  .compare :is(table, tbody, tr, th, td) {
+    display: block;
+  }
+
+  .compare thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .compare :is(th, td) {
+    border: 0;
+    padding: 0.4rem 0;
+  }
+
+  .compare tbody tr {
+    padding-block: 1.25rem;
+    border-bottom: 1px solid rgb(35 35 61 / 0.15);
+  }
+
+  .compare tbody th {
+    font-size: 1.25rem;
+  }
+
+  .compare td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--color-muted);
+  }
+}
